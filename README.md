@@ -123,6 +123,6 @@ I'm a passionate **Full Stack Developer** with hands-on experience in building m
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/shaul-akello-53a46b226/)
 - 📧 Email: shaulakelo@gmail.com  
-- 🌍 Portfolio: (https://portfolio-site-49j6.onrender.com/)
+- 🌍 Portfolio: (https://www.shaulakelo.com/)
 
 
