@@ -7,9 +7,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer;Tech+Enthusiast)](https://git.io/typing-svg)
 
-I'm a passionate **Full Stack Developer** with hands-on experience in building modern web and mobile applications. My projects span across **Flutter**, **Spring Boot**, **React**, **Vue.js**, and **RESTful APIs**, showcasing a strong foundation in **frontend**, **backend**, and **database** design.
-
-
+Software developer & data scientist · Nairobi, Kenya. Full-stack web apps (React, Next.js), data pipelines & dashboards. Open to freelance work.
 
 
 <h3 align="center">Connect with me:</h3>
