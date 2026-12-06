@@ -5,7 +5,7 @@
 
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer;Tech+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer;Data+Scientist;Tech+Enthusiast)](https://git.io/typing-svg)
 
 Software developer & data scientist · Nairobi, Kenya. Full-stack web apps (React, Next.js), data pipelines & dashboards. Open to freelance work.
 
